@@ -1,0 +1,20 @@
+export const ASSETS = {
+  logo: '/assets/logo.png',
+  hero: '/assets/hero_img.png',
+  cart: '/assets/cart_icon.png',
+  bin: '/assets/bin_icon.png',
+  dropdown: '/assets/dropdown_icon.png',
+  exchange: '/assets/exchange_icon.png',
+  profile: '/assets/profile_icon.png',
+  quality: '/assets/quality_icon.png',
+  search: '/assets/search_icon.png',
+  starDull: '/assets/star_dull_icon.png',
+  star: '/assets/star_icon.png',
+  support: '/assets/support_img.png',
+  menu: '/assets/menu_icon.png',
+  about: '/assets/about_img.png',
+  contact: '/assets/contact_img.png',
+  razorpay: '/assets/razorpay_logo.png',
+  stripe: '/assets/stripe_logo.png',
+  cross: '/assets/cross_icon.png'
+} as const;

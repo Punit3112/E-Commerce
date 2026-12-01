@@ -228,7 +228,7 @@ const placeOrderStripe = async (req, res) => {
       quantity: 1
     })
 
-    const frontendUrl = (process.env.FRONTEND_URL || 'http://localhost:5173').replace(/\/$/, '')
+    const frontendUrl = (process.env.FRONTEND_URL || 'http://localhost:4200').replace(/\/$/, '')
     const session = await stripe.checkout.sessions.create({
       mode: 'payment',
       allowed_payment_method_types: ['card'],
